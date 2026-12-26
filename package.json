@@ -36,6 +36,7 @@
   "homepage": "https://crashbytes.com/articles/tutorial-github-actions-ci-cd-complete-guide-workflow-automation-2025",
   "overrides": {
     "brace-expansion": ">=5.0.8",
-    "js-yaml": ">=5.2.2"
+    "js-yaml": ">=5.2.2",
+    "cross-spawn": ">=7.1.1"
   }
 }
